@@ -1,0 +1,11 @@
+# macOS and Windows clutter
+.DS_Store
+Thumbs.db
+
+# Arduino and editor build files
+build/
+*.hex
+*.elf
+*.bin
+.vscode/
+.idea/

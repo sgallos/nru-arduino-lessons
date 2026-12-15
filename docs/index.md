@@ -6,14 +6,15 @@ title: GitHub for Beginners
 
 GitHub's biggest superpower is **version control**. Every time you save your code with a short message (a commit), GitHub remembers it. Later you can see exactly which lines changed, when, and why.
 
-You'll change a short Python program that makes a turtle walk across the screen, then see the exact line you changed. You'll do it two ways, both in your web browser:
+You'll change a short Python program that makes a turtle walk across the screen, then see the exact line you changed. You'll do it three ways:
 
 - **Way 1: Google Colab.** Run the code, change it, watch it work, and save it straight to GitHub.
 - **Way 2: Edit on GitHub.** Change the code right on GitHub and see what changed before you save.
+- **Way 3: GitHub Desktop.** A free app that tracks changes to files on your own computer.
 
-**Nothing to install. No Arduino and no coding experience needed.** The turtle is the same program from Episode 6, *Scratch to Python*.
+**Ways 1 and 2 need nothing installed. No Arduino and no coding experience needed.** The turtle is the same program from Episode 6, *Scratch to Python*.
 
-**Time:** about 30 minutes
+**Time:** about 30 minutes for Ways 1 and 2, plus about 20 minutes for GitHub Desktop
 
 ## What you need
 
@@ -29,7 +30,8 @@ You'll change a short Python program that makes a turtle walk across the screen,
 4. [Way 2: Change it on GitHub](#4-way-2-change-it-on-github)
 5. [Try ideas on a branch](#5-try-ideas-on-a-branch)
 6. [Share your change with your mentor](#6-share-your-change-with-your-mentor)
-7. [Next steps](#7-next-steps)
+7. [Way 3: GitHub Desktop, on your own computer](#7-way-3-github-desktop-on-your-own-computer)
+8. [Next steps](#8-next-steps)
 
 ## Words you'll see
 
@@ -199,9 +201,76 @@ Stuck? Go to the [Issues tab](https://github.com/sgallos/github-practice/issues)
 
 ---
 
-## 7. Next steps
+## 7. Way 3: GitHub Desktop, on your own computer
 
-- **GitHub Desktop.** A free app that does all of this on your own computer, so you can track changes to any file, like your Arduino sketches. See the [Arduino version of this tutorial](github-desktop-tutorial.md).
+So far everything happened in your browser. **GitHub Desktop** is a free app that keeps a copy of your project on your own computer. It shows you what changed in any file, like an Arduino sketch, before you save it to GitHub.
+
+### Install it
+
+**On a Mac**
+1. Go to [desktop.github.com](https://desktop.github.com/) and click **Download for macOS**.
+2. Open your **Downloads** folder and double-click the **GitHub Desktop** zip file.
+3. Drag **GitHub Desktop** into your **Applications** folder, then double-click it to open it.
+4. If your Mac asks whether you're sure you want to open an app from the internet, click **Open**.
+
+**On Windows**
+1. Go to [desktop.github.com](https://desktop.github.com/) and click **Download for Windows**.
+2. Open your **Downloads** folder and double-click the **GitHubDesktopSetup** file. It installs and opens by itself.
+
+### Sign in
+
+1. On the welcome screen, click **Sign in to GitHub.com**.
+2. Your browser opens. Sign in if it asks, then click **Authorize desktop**. If your browser asks to open GitHub Desktop, click **Open**.
+3. Back in the app, under **Configure Git**, use your name and the email on your GitHub account, then click **Finish**.
+
+Missed the welcome screen? On a Mac, go to **GitHub Desktop > Settings > Accounts**. On Windows, go to **File > Options > Accounts**.
+
+### Download your fork (clone)
+
+1. Click **File > Clone repository**.
+2. Click the **GitHub.com** tab and pick **YOUR-USERNAME/github-practice**.
+3. Leave **Local path** as it is, and click **Clone**.
+4. If it asks **How are you planning to use this fork?**, choose **For my own purposes** and click **Continue**.
+
+Click the **History** tab on the left. Every commit you made in Ways 1 and 2 is there. Click one to see its diff.
+
+### Change a file and see what changed
+
+1. Click **Repository > Show in Finder** (Mac) or **Repository > Show in Explorer** (Windows). Your project folder opens.
+2. Open **README.md** with a plain text editor:
+   - **Mac:** right-click it, choose **Open With > TextEdit**.
+   - **Windows:** right-click it, choose **Open with > Notepad**.
+3. At the very bottom, add a new line: `Hi, I'm YOUR NAME and I'm learning GitHub.` Save the file.
+4. Go back to GitHub Desktop. The **Changes** tab now shows **README.md**. Click it. Your new line is green with a plus (+).
+
+**Oops?** Right-click **README.md** in the **Changes** list and choose **Discard changes**. The file goes back to how it was. If you try this, add your line again before moving on.
+
+### Commit and push
+
+1. In the **Summary** box at the bottom left, type `Add my name to the README`.
+2. Click **Commit to main**. The commit is saved on your computer.
+3. Click **Push origin** at the top. Now it's on GitHub too.
+4. Refresh your fork on github.com. Your name is at the bottom of the page.
+
+### Undo a commit
+
+In the **History** tab, right-click your commit and choose **Revert changes in commit**. GitHub Desktop makes a new commit that removes your line. Click **Push origin** to send it to GitHub. Both commits stay in your history, so nothing is lost.
+
+### Get changes made somewhere else
+
+Make a change in Colab or on github.com, like in Ways 1 and 2. Then in GitHub Desktop, click **Fetch origin**. When the button changes to **Pull origin**, click it. The new commit shows up in your **History**, and the file on your computer is updated.
+
+### Branches in GitHub Desktop
+
+1. Click **Current branch** at the top, then **New branch**. Name it `desktop-test` and click **Create branch**.
+2. Change the README again, then commit and push.
+3. Click **Current branch** and switch back to **main**. Look at README.md in your folder. Your change is gone, because it only lives on `desktop-test`. Switch back, and it's there again.
+
+---
+
+## 8. Next steps
+
+- **Arduino sketches.** Track changes to your Arduino code the same way. See the [Arduino version of this tutorial](github-desktop-tutorial.md).
 - **GitHub Codespaces.** A full code editor in the browser that can also run your code. On any repo, click **Code > Codespaces**.
 
 ## Check your understanding
@@ -210,6 +279,7 @@ Stuck? Go to the [Issues tab](https://github.com/sgallos/github-practice/issues)
 2. What's the difference between your fork's `main` and the original `main`?
 3. You made a change on a branch, but `main` doesn't have it. Why? How do you get it there?
 4. Why is `Make the turtle walk farther` a better commit message than `update`?
+5. In GitHub Desktop, you committed but your change isn't on github.com. What step did you skip?
 
 ---
 

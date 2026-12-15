@@ -30,15 +30,23 @@ Do them in order. Each lesson folder has its own README with the parts list, wir
 3. Open the `.ino` file inside a lesson folder, for example `lessons/01-joystick/joystick/joystick.ino`.
 4. Plug in your Arduino, pick your board and port under **Tools**, and click **Upload**.
 
-Want to save your own changes on GitHub instead of just downloading? Follow the [GitHub guide](docs/github-guide.md).
+## New to GitHub? Start here
+
+**[GitHub for Beginners](https://sgallos.github.io/nru-arduino-lessons/)** walks you through installing GitHub Desktop, changing a short Python program in Google Colab, and seeing exactly what changed. No Arduino needed.
+
+There's also an [Arduino version of the tutorial](docs/github-desktop-tutorial.md) and a shorter [GitHub guide](docs/github-guide.md) with the command-line version.
 
 ## Repo layout
 
 ```
 nru-arduino-lessons/
 ├── README.md               you are here
-├── docs/
-│   └── github-guide.md     how to fork, clone, commit, and open a pull request
+├── colab/
+│   └── walking_turtle.ipynb   the Python notebook used in the GitHub tutorial
+├── docs/                   the GitHub for Beginners website
+│   ├── index.md            the tutorial page
+│   ├── github-desktop-tutorial.md   the same tutorial using the Arduino servo code
+│   └── github-guide.md     short guide with the command-line version
 ├── images/                 wiring diagrams and photos
 └── lessons/
     ├── 01-joystick/

@@ -97,7 +97,7 @@ while not (xcor() > 100):      # repeat until x position > 100
 ### Save it to GitHub
 
 1. Click **Edit > Clear all outputs**. This keeps the turtle drawings out of your save, so only your code change gets saved.
-2. Click **File > Save a copy in GitHub**. The first time, Colab asks you to sign in to GitHub and give it permission.
+2. Click **File > Save a copy in GitHub**. Don't pick **Save a copy as a GitHub Gist**, which saves outside your project. The first time, Colab asks you to sign in to GitHub and give it permission.
 3. Fill in the box:
    - **Repository:** `YOUR-USERNAME/github-practice` (your fork, not `sgallos`)
    - **Branch:** `main`

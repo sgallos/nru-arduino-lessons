@@ -97,12 +97,12 @@ while not (xcor() > 100):      # repeat until x position > 100
 ### Save it to GitHub
 
 1. Click **Edit > Clear all outputs**. This keeps the turtle drawings out of your save, so only your code change gets saved.
-2. Click **File > Save a copy in GitHub**. Don't pick **Save a copy as a GitHub Gist**, which saves outside your project. The first time, Colab asks you to sign in to GitHub and give it permission.
+2. Click **Save in GitHub to keep changes** at the top, next to the file name. (**File > Save** does the same thing.) Don't pick **Save a copy as a GitHub Gist**, which saves outside your project. The first time, Colab asks you to sign in to GitHub and give it permission.
 3. Fill in the box:
    - **Repository:** `YOUR-USERNAME/github-practice` (your fork, not `sgallos`)
    - **Branch:** `main`
    - **Commit message:** `Make the turtle walk farther`
-   - **Include a link to Colab:** uncheck it
+   - **Include a link to Colab:** uncheck it. If you leave it checked, Colab adds an extra "Open in Colab" button to the top of your notebook, and that shows up in your diff too.
 4. Click **OK**.
 
 That's a commit. Good commit messages say what changed, in a few words, like `Make the turtle walk farther`. Not `stuff` or `update`.
@@ -158,7 +158,7 @@ A **branch** lets you try something without changing `main`. If it works, you me
 ### Change it on the branch
 
 Use either way you learned:
-- **Colab:** in **Save a copy in GitHub**, pick **Branch:** `turtle-jumps`.
+- **Colab:** when you click **Save in GitHub to keep changes**, pick **Branch:** `turtle-jumps`.
 - **GitHub:** in the code editor, click the branch name at the bottom left and switch to `turtle-jumps` before you change anything.
 
 Try making the turtle jump 3 times. At the bottom of the notebook, add:

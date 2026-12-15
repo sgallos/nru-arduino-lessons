@@ -1,6 +1,6 @@
 # NRU Arduino Lessons: Joystick and Servo
 
-Three short Arduino lessons from Project NRU (Neural Rehabilitation Unit) in the Miami Dade College Makers Club. Each one builds on the last, ending with a joystick that moves two servos. That's the same idea the NRU hand uses: read an input, then move a motor.
+Three short Arduino lessons by Sebastian Gallo, taught through Open Circuit to the Miami Dade College Makers Club and its Project NRU (Neural Rehabilitation Unit) team. Each one builds on the last, ending with a joystick that moves two servos. That's the same idea the NRU hand uses: read an input, then move a motor.
 
 This repo is also a hands-on example of how to use GitHub. You'll download the code, run it, change it, and share your changes back.
 
@@ -69,3 +69,9 @@ Open an [issue](../../issues) and describe what happened. Include your board, wh
 ## Contributing
 
 Found a bug or have a better version? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Credits
+
+Created by **Sebastian Gallo**, a computational neuroscientist who teaches and mentors the Miami Dade College Makers Club through **Open Circuit**. He wrote the lessons, the code and the GitHub tutorial.
+
+The **MDC Makers Club** students present the lessons on video, test every step, and help make each one better.

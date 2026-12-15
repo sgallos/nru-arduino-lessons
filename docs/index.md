@@ -234,4 +234,10 @@ These come from the end of the notebook. Make each one its own commit, then clic
 
 ---
 
-*Made by the Miami Dade College Makers Club. The Arduino lessons are in the [same project](https://github.com/sgallos/nru-arduino-lessons).*
+## Credits
+
+Created by **Sebastian Gallo**, a computational neuroscientist who teaches and mentors the Miami Dade College Makers Club through **Open Circuit**. He wrote this tutorial and the lessons behind it.
+
+The **MDC Makers Club** students present the lessons on video, test every step, and help make each one better.
+
+The Arduino lessons are in the [same project](https://github.com/sgallos/nru-arduino-lessons).

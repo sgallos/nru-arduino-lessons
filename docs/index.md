@@ -260,6 +260,26 @@ Click the **History** tab on the left. Every commit you made in Colab and on Git
 3. Click **Push origin** at the top. Now it's on GitHub too.
 4. Refresh your fork on github.com. Your name is at the bottom of the page.
 
+### Change the code with VS Code
+
+GitHub Desktop doesn't edit files. It tracks changes you make with other apps. To change the notebook on your computer, use **VS Code**, a free code editor that opens notebooks as cells, like Colab.
+
+**Install it**
+- **Mac:** go to [code.visualstudio.com](https://code.visualstudio.com/) and click **Download for Mac**. Open the zip in **Downloads**, drag **Visual Studio Code** into **Applications**, and open it. If your Mac asks, click **Open**.
+- **Windows:** go to [code.visualstudio.com](https://code.visualstudio.com/), click **Download for Windows**, run the installer, and keep the default choices.
+
+**Change the code**
+1. In GitHub Desktop, click **Repository > Open in Visual Studio Code**. VS Code opens your project folder.
+2. If VS Code asks **Do you trust the authors of the files in this folder?**, click **Yes, I trust the authors**. It's your own fork.
+3. Click **practice_turtle.ipynb** on the left. It opens as cells.
+4. In the Step 2 cell, change `"Hello!"` to `"Hola!"`.
+5. Save with **⌘S** (Mac) or **Ctrl+S** (Windows). You don't need to run it. If VS Code suggests installing Python or picking a kernel, you can skip that.
+
+**See what changed, then commit**
+1. Go back to GitHub Desktop. The **Changes** tab shows **practice_turtle.ipynb**. Click it to see your line in red and green, before you commit.
+2. In **Summary**, type `Make the turtle say Hola`, click **Commit to main**, then **Push origin**.
+3. Open the notebook in Colab from your fork and run it. The turtle says Hola.
+
 ### Undo a commit
 
 In the **History** tab, right-click your commit and choose **Revert changes in commit**. GitHub Desktop makes a new commit that removes your line. Click **Push origin** to send it to GitHub. Both commits stay in your history, so nothing is lost.

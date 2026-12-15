@@ -32,7 +32,7 @@ Do them in order. Each lesson folder has its own README with the parts list, wir
 
 ## New to GitHub? Start here
 
-**[GitHub for Beginners](https://sgallos.github.io/nru-arduino-lessons/)** walks you through installing GitHub Desktop, changing a short Python program in Google Colab, and seeing exactly what changed. No Arduino needed.
+**[GitHub for Beginners](https://sgallos.github.io/nru-arduino-lessons/)** walks you through forking the [practice repo](https://github.com/sgallos/github-practice), changing a short Python program in Google Colab or right on GitHub, and seeing exactly what changed. Everything happens in your browser. No install and no Arduino needed.
 
 There's also an [Arduino version of the tutorial](docs/github-desktop-tutorial.md) and a shorter [GitHub guide](docs/github-guide.md) with the command-line version.
 
@@ -42,7 +42,7 @@ There's also an [Arduino version of the tutorial](docs/github-desktop-tutorial.m
 nru-arduino-lessons/
 ├── README.md               you are here
 ├── colab/
-│   └── walking_turtle.ipynb   the Python notebook used in the GitHub tutorial
+│   └── walking_turtle.ipynb   the Python notebook from Episode 6
 ├── docs/                   the GitHub for Beginners website
 │   ├── index.md            the tutorial page
 │   ├── github-desktop-tutorial.md   the same tutorial using the Arduino servo code

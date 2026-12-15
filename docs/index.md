@@ -96,14 +96,15 @@ while not (xcor() > 100):      # repeat until x position > 100
 
 ### Save it to GitHub
 
-1. Click **Edit > Clear all outputs**. This keeps the turtle drawings out of your save, so only your code change gets saved.
-2. Click **Save in GitHub to keep changes** at the top, next to the file name. (**File > Save** does the same thing.) Don't pick **Save a copy as a GitHub Gist**, which saves outside your project. The first time, Colab asks you to sign in to GitHub and give it permission.
-3. Fill in the box:
+1. Click **Save in GitHub to keep changes** at the top, next to the file name. (**File > Save** does the same thing.) Don't pick **Save a copy as a GitHub Gist**, which saves outside your project. The first time, Colab asks you to sign in to GitHub and give it permission.
+2. Fill in the box:
    - **Repository:** `YOUR-USERNAME/github-practice` (your fork, not `sgallos`)
    - **Branch:** `main`
    - **Commit message:** `Make the turtle walk farther`
    - **Include a link to Colab:** uncheck it. If you leave it checked, Colab adds an extra "Open in Colab" button to the top of your notebook, and that shows up in your diff too.
-4. Click **OK**.
+3. Click **OK**.
+
+The turtle drawings don't get saved, only your code. This notebook is set up that way (**Edit > Notebook settings > Omit code cell output when saving**), so your diff only shows what you changed.
 
 That's a commit. Good commit messages say what changed, in a few words, like `Make the turtle walk farther`. Not `stuff` or `update`.
 
@@ -232,7 +233,14 @@ Missed the welcome screen? On a Mac, go to **GitHub Desktop > Settings > Account
 3. Leave **Local path** as it is, and click **Clone**.
 4. If it asks **How are you planning to use this fork?**, choose **For my own purposes** and click **Continue**.
 
-Click the **History** tab on the left. Every commit you made in Ways 1 and 2 is there. Click one to see its diff.
+Click the **History** tab on the left. Every commit you made in Colab and on GitHub is there. Click one to see its diff.
+
+### Bring in a change from Colab (pull)
+
+1. In Colab, change the turtle again, run it, and click **Save in GitHub to keep changes**, like in Way 1.
+2. In GitHub Desktop, click **Fetch origin** at the top. It checks GitHub for anything new.
+3. When the button changes to **Pull origin**, click it. This downloads the new commit to your computer.
+4. Open the **History** tab. Your Colab commit is at the top. Click it to see the change.
 
 ### Change a file and see what changed
 
@@ -255,10 +263,6 @@ Click the **History** tab on the left. Every commit you made in Ways 1 and 2 is 
 ### Undo a commit
 
 In the **History** tab, right-click your commit and choose **Revert changes in commit**. GitHub Desktop makes a new commit that removes your line. Click **Push origin** to send it to GitHub. Both commits stay in your history, so nothing is lost.
-
-### Get changes made somewhere else
-
-Make a change in Colab or on github.com, like in Ways 1 and 2. Then in GitHub Desktop, click **Fetch origin**. When the button changes to **Pull origin**, click it. The new commit shows up in your **History**, and the file on your computer is updated.
 
 ### Branches in GitHub Desktop
 
